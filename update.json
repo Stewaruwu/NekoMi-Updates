@@ -1,0 +1,10 @@
+{
+  "versionName": "0.5.7",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.5.7/NekoMi-0.5.7.apk",
+  "sha256": "",
+  "changelog": [
+    "Canal de actualizaciones trasladado a un repositorio público independiente.",
+    "Esta versión puente prepara NekoMi para recibir las próximas versiones desde NekoMi-Updates."
+  ]
+}
