@@ -1,12 +1,10 @@
 {
-  "versionName": "0.5.8",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.5.7/NekoMi-0.5.7.apk",
-  "sha256": "8fa0b090d30d999f86ba460c6bd1cc1ba1c38d1b9f51482ecc9288f4253d6f34",
+  "versionName": "0.5.9",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.5.7/NekoMi-0.5.9.apk",
+  "sha256": "314821ff32cdac7afd863e63db812a6dbe786c22ffd3525f513d7077e6c22e47",
   "changelog": [
-     "Avisos agrupados de los nuevos capítulos de AnimeAV1.",
-    "Ficha corregida: estado según el horario y año en lugar del ID.",
-    "Galería de imágenes y filtro por género corregidos.",
-    "El reproductor adelanta 90 segundos desde la posición actual."
+      "Se corrigió la detección de actualizaciones desde NekoMi-Updates.",
+    "Esta versión sirve de puente para las actualizaciones automáticas futuras."
   ]
 }
