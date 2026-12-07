@@ -1,11 +1,11 @@
 {
-  "versionName": "0.7.0",
-  "versionCode": 16,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.7.0/NekoMi-0.7.0.apk",
-  "sha256": "ead4d78816e4da51667d93bf8a48acdb5b4576adc101c04de5415861a4014ef4",
+  "versionName": "0.7.1",
+  "versionCode": 17,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.7.1/NekoMi-0.7.1.apk",
+  "sha256": "3611762d6fe9affd75c4ce7f26c836ec44a865d909cf882d17b7a9e778364ba5",
   "changelog": [
-    "Perfil personalizable con estadísticas y respaldo restaurable.",
-    "Mejoras en navegación, seguimiento de episodios y avisos de novedades.",
-    "Ajustes reorganizados y nuevas opciones de personalización."
+    "Últimos vistos ahora reúne la actividad por anime y facilita volver a cada ficha.",
+    "Configuración y Favoritos presentan una organización más clara.",
+    "El perfil muestra tu nivel y la restauración del respaldo reúne el progreso en un solo aviso."
   ]
 }
