@@ -1,13 +1,11 @@
 {
-  "versionName": "0.6.0",
-  "versionCode": 15,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.6.0/NekoMi-0.6.0.apk",
-  "sha256": "883932575e38e8abf4e56faaea412582e747e41e78f3fc2f3d1cf36ae6088149",
+  "versionName": "0.7.0",
+  "versionCode": 16,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.7.0/NekoMi-0.7.0.apk",
+  "sha256": "ead4d78816e4da51667d93bf8a48acdb5b4576adc101c04de5415861a4014ef4",
   "changelog": [
-    "Últimos capítulos: feed actualizado y guardado localmente; se puede revisar manualmente.",
-    "Avisos de capítulos nuevos con opción de limitarse a animes de Seguir y Favoritos.",
-    "Personalización añade descargas solo por Wi-Fi o mientras el teléfono carga.",
-    "El menú incluye una pista del easter egg, compartir y realimentación.",
-    "Se quitó el botón Cerrar de abajo a la derecha del reproductor."
+    "Perfil personalizable con estadísticas y respaldo restaurable.",
+    "Mejoras en navegación, seguimiento de episodios y avisos de novedades.",
+    "Ajustes reorganizados y nuevas opciones de personalización."
   ]
 }
