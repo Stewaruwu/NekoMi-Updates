@@ -1,10 +1,11 @@
 {
-  "versionName": "0.1.1",
-  "versionCode": 2,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.1.1/NekoMi-TV-0.1.1.apk",
-  "sha256": "825c7e09c1ec9306dcaa01795cca382b2236764b646954acc19bda451162a800",
+  "versionName": "0.1.2",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.1.2/NekoMi-TV-0.1.2.apk",
+  "sha256": "c954ecebadb4a1f8ce3788e321f7aea830b61d3c56a8e8b2eb6d1265920ea493",
   "changelog": [
-    "NekoMi TV incorpora navegación adaptada al control remoto.",
-    "Se corrigieron errores de compilación y se mejoró la estabilidad."
+    "Reproducción HLS reforzada para servidores de AnimeAV1.",
+    "Nuevas opciones de aspecto y preferencias de servidor.",
+    "Navegación y controles del reproductor mejorados."
   ]
 }
