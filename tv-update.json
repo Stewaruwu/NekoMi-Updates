@@ -1,11 +1,11 @@
 {
-  "versionName": "0.1.9",
-  "versionCode": 10,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.1.9/NekoMi-TV-0.1.9.apk",
-  "sha256": "71d6de5a95b670898fe4209e9dd3b1608c0dc11cb51182b91340ff23b5b3107a",
+  "versionName": "0.2.0",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.2.0/NekoMi-TV-0.2.0.apk",
+  "sha256": "2de7d3ee3ace55a1e29a8de530ed37bfda309b38a7a29cdf622b6cbb042ea5dc",
   "changelog": [
-    "Elige el orden ascendente o descendente de los capítulos desde Opciones.",
-    "Emisión aparece debajo de Buscar en el menú lateral.",
-    "El logo del menú se adapta a la apariencia y los colores elegidos."
+    "Los rangos de episodios respetan el número real y el orden elegido.",
+    "Las miniaturas se cargan al abrir cada grupo de capítulos.",
+    "Últimos capítulos muestra la portada del anime."
   ]
 }
