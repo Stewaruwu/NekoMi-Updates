@@ -1,11 +1,11 @@
 {
-  "versionName": "0.1.6",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.1.6/NekoMi-TV-0.1.6.apk",
-  "sha256": "ccdab58e2012ec414c10ccc9075bbbdd3382e508cddd50217d878b224c65009b",
+  "versionName": "0.1.7",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.1.7/NekoMi-TV-0.1.7.apk",
+  "sha256": "93d5cdcca86ea91b8bce253a1d1d8e2004f69bf356e8aace1249024656583585",
   "changelog": [
-    "Organiza tus animes en Seguir, Terminado, Zzz y Pendiente.",
-    "Busca con un teclado en pantalla y explora géneros de AnimeAV1.",
-    "Continúa capítulos vistos y navega la línea de tiempo con el control remoto."
+    "Perfiles independientes para mantener separadas las listas, el historial y los ajustes de cada persona.",
+    "Menú lateral y portadas más estables al navegar con el control remoto.",
+    "El botón Atrás oculta primero los controles del reproductor y vuelve a la ficha con una segunda pulsación."
   ]
 }
