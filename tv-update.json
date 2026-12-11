@@ -1,11 +1,11 @@
 {
-  "versionName": "0.1.4",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.1.4/NekoMi-TV-0.1.4.apk",
-  "sha256": "91291d17b5415d84d03613b2be46ea049d50c52d5e0cabf9f67a3d15eee1b346",
+  "versionName": "0.1.5",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.1.5/NekoMi-TV-0.1.5.apk",
+  "sha256": "9e5cff06f42c2f45983322d2aea1207b94459ec08ece8177b9dd9890706b040e",
   "changelog": [
-    "Accesos permanentes a Opciones y Perfil en el menú lateral.",
-    "Perfil personalizable con estadísticas de biblioteca.",
-    "Respaldo compatible con NekoMi Mobile para transferir perfil, favoritos, vistos e historial."
+    "Apariencia alineada con NekoMi Mobile, con nuevas opciones de color.",
+    "Controles del reproductor adaptados al control remoto.",
+    "Mejoras de navegación, búsqueda, emisión y perfil."
   ]
 }
