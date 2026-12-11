@@ -1,11 +1,11 @@
 {
-  "versionName": "0.1.8",
-  "versionCode": 9,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.1.8/NekoMi-TV-0.1.8.apk",
-  "sha256": "fadad693335f1b7bae515a874a1a51f4ac28e93ac4dce36398c54b2313b883b1",
+  "versionName": "0.1.9",
+  "versionCode": 10,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/tv-v0.1.9/NekoMi-TV-0.1.9.apk",
+  "sha256": "71d6de5a95b670898fe4209e9dd3b1608c0dc11cb51182b91340ff23b5b3107a",
   "changelog": [
-    "Navegación más fluida entre las secciones de Inicio.",
-    "El menú lateral muestra el logo de NekoMi.",
-    "Mejor respuesta al recorrer las portadas con el control remoto."
+    "Elige el orden ascendente o descendente de los capítulos desde Opciones.",
+    "Emisión aparece debajo de Buscar en el menú lateral.",
+    "El logo del menú se adapta a la apariencia y los colores elegidos."
   ]
 }
