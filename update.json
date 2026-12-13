@@ -1,11 +1,11 @@
 {
-  "versionName": "0.7.2",
-  "versionCode": 18,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.7.2/NekoMi-0.7.2.apk",
-  "sha256": "4ed0dc681951569d626aa1c1464c8b450c1cde9c97506433815678ed423b681e",
+  "versionName": "0.7.3",
+  "versionCode": 19,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.7.3/NekoMi-0.7.3.apk",
+  "sha256": "b548ecd577c66c89333c1233cd10ebcd16512f6fcd2a43efd13a9301e8003502",
   "changelog": [
-    "Reproducción más estable al girar la pantalla y mejor continuidad del avance.",
-    "La selección de servidores ofrece una salida más clara cuando uno no responde.",
-    "NekoMi estrena un detalle navideño en su icono."
+    "Cada episodio conserva su propia posición de reproducción.",
+    "Los capítulos sin progreso comienzan desde el inicio.",
+    "Se corrigió el avance y retroceso entre capítulos desde el reproductor."
   ]
 }
