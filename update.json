@@ -1,11 +1,12 @@
 {
-  "versionName": "0.7.3",
-  "versionCode": 19,
-  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.7.3/NekoMi-0.7.3.apk",
-  "sha256": "b548ecd577c66c89333c1233cd10ebcd16512f6fcd2a43efd13a9301e8003502",
+  "versionName": "0.7.4",
+  "versionCode": 20,
+  "apkUrl": "https://github.com/Stewaruwu/NekoMi-Updates/releases/download/v0.7.4/NekoMi-0.7.4.apk",
+  "sha256": "70D30393E2553ADA29CEA8E67604A6DECE5A3EDB52D8DE40125B27B8EE4DCF1D",
   "changelog": [
-    "Cada episodio conserva su propia posición de reproducción.",
-    "Los capítulos sin progreso comienzan desde el inicio.",
-    "Se corrigió el avance y retroceso entre capítulos desde el reproductor."
+    "Mejoras en el perfil, la biblioteca y el horario de AnimeAV1.",
+    "Nuevos logros y niveles, y navegación entre información y episodios.",
+    "Se añadió No molestar y la actualización del inicio al deslizar.",
+    "Correcciones en las miniaturas de episodios."
   ]
 }
